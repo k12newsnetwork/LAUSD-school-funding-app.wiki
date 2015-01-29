@@ -9,19 +9,19 @@ Initial thoughts: there's a lot of data on K-12 education. But does it match wit
 
 Using California as a template, these are some likely databases:
 
-[Califronia Department of Education Student and School Data Files (Downloadable)](http://www.cde.ca.gov/ds/sd/sd/)
+[California Department of Education Student and School Data Files (Downloadable)](http://www.cde.ca.gov/ds/sd/sd/)
 
-Enrollment Data
-CALPADS Unduplicated Pupil Count (UPC) Data
-Graduates Data
-Dropouts Data
-Cohort Outcome Data
-CBEDS School/District Data
-English Learner (EL) Data
-Expulsion and Suspension Data
-Truancy Data
-Student Poverty - FRPM Data
-Historical Data Files
+* Enrollment Data
+* CALPADS Unduplicated Pupil Count (UPC) Data
+* Graduates Data
+* Dropouts Data
+* Cohort Outcome Data
+* CBEDS School/District Data
+* English Learner (EL) Data
+* Expulsion and Suspension Data
+* Truancy Data
+* Student Poverty - FRPM Data
+* Historical Data Files
 
 **Can we make an app that helps families find the information they're interested in?**
 
