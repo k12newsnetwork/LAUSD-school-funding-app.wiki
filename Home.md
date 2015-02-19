@@ -1,4 +1,4 @@
-Welcome to the crackingcodehack wiki!
+Welcome to the LAUSD school fund app wiki!
 
 Initial thoughts: there's a lot of data on K-12 education. But does it match with what people want to know?
 
